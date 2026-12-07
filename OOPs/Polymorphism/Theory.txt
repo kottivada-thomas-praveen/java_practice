@@ -1,0 +1,19 @@
+What is Polymorphism?
+The word Polymorphism comes from two words:
+- Poly = Many
+- Morph = Forms
+So, Polymorphism means One thing behaving in many forms.
+
+In Java, polymorphism allows a single method, object, or reference to behave differently depending on the situation.
+
+
+The same person can behave in different roles:
+- At home → Son
+- At college → Student
+- At work → Employee
+
+Types of Polymorphism in Java---------
+
+Java supports two types of polymorphism:
+1. Compile-time Polymorphism (Static Polymorphism)
+2. Runtime Polymorphism (Dynamic Polymorphism)
