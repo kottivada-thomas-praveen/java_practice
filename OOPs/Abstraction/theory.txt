@@ -1,1 +1,0 @@
-Abstraction = Hiding implementation details and showing only essential functionality.
