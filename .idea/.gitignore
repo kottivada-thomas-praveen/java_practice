@@ -8,3 +8,43 @@
 # Datasource local storage ignored files
 /dataSources/
 /dataSources.local.xml
+
+# Text files
+*.txt
+
+# PDF files
+*.pdf
+
+# Microsoft Office files
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+
+# Log files
+*.log
+
+# Backup files
+*.bak
+*.tmp
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.idea/
+.vscode/

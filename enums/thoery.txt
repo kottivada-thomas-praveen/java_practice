@@ -1,0 +1,49 @@
+What is an Enum?
+Enum (Enumeration) is a special data type in Java used to represent a fixed set of constants.
+
+In simple words, when you know that a variable can have only a limited number of predefined values, you can use an enum.
+
+
+Declaring an Enum:
+
+Syntax:
+enum EnumName {
+    CONSTANT1,
+    CONSTANT2,
+    CONSTANT3
+}
+
+Creating and Accessing Enum Variables
+You cannot create enum objects using new.
+
+Instead, access the predefined constants directly.
+enum Direction {
+    NORTH,
+    SOUTH,
+    EAST,
+    WEST
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Direction d = Direction.NORTH;
+
+        System.out.println(d);
+    }
+}
+
+methods:
+
+| Method | Purpose |
+|---|---|
+| `values()` | Returns all enum constants |
+| `valueOf()` | Gets a constant using its name |
+| `ordinal()` | Returns the index position |
+| `name()` | Returns the constant name |
+| `toString()` | Returns the String representation |
+| `equals()` | Checks equality |
+| `compareTo()` | Compares declaration order |
+| `getDeclaringClass()` | Returns the declaring enum class |
+| `hashCode()` | Returns the hash code |
+| `getClass()` | Returns the runtime class |

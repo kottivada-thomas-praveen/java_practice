@@ -1,0 +1,10 @@
+Encapsulation is one of the four main pillars of OOP (Object-Oriented Programming).
+
+1. What is Encapsulation?
+Encapsulation is the process of wrapping data (variables) and methods into a single unit (class) and restricting direct access to the data.
+
+In simple words:
+
+Encapsulation = Data Hiding + Data Binding
+- Data Binding: Combining variables and methods inside a class.
+- Data Hiding: Restricting direct access to variables using access modifiers like private.
