@@ -9,11 +9,11 @@ import java.io.IOException;
 public class filecreating {
 
     public static void main(String[] args) throws IOException{
-        File folderCreating = new File("./Projects/LibraryManagement/");
+        File folderCreating = new File("/com");
         File fileCreating = new File(folderCreating+"/book.java");
 
         // Create a File
-        fileCreating.createNewFile();
+        // fileCreating.createNewFile();
 
 
         // Delete a File
@@ -26,7 +26,7 @@ public class filecreating {
         //     folderCreating.mkdir();
         // }
 
-        // folderCreating.mkdir();
+        folderCreating.mkdir();
         
         // delete a Folder
         // if (folderCreating.exists()) {
